@@ -1,0 +1,21 @@
+# build outputs
+build/
+*.class
+desktop/test-classes/
+desktop/test/
+
+# IDE / OS
+.idea/
+*.iml
+.gradle/
+local.properties
+.DS_Store
+Thumbs.db
+*.swp
+
+# signing keys / local secrets
+*.p12
+*.jks
+*.keystore
+keystore.properties
+
